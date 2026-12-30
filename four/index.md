@@ -17,7 +17,7 @@ permalink: /four/
 - **备份日记** 在「设置」中选择「导出本地日记」，保存包含记录、表单和照片的 JSON 副本。
 - **管理同步和账号** 在「设置」中管理同步。在 Four 账号页面可以注销账号。iCloud 或 WebDAV 中的副本可在对应服务中管理。
 
-[查看隐私政策](/four/privacy/)
+[用户协议](/four/terms/) · [隐私政策](/four/privacy/)
 
 ## Four Support
 
@@ -29,4 +29,4 @@ Four is available for iPhone and iPad. Email [dev@bapaws.com](mailto:dev@bapaws.
 - **Back up your journal** In Settings, choose Export Local Journal to save a JSON copy of entries, forms, and photos.
 - **Manage sync and your account** Change sync settings in Settings. To close your account, open the Four Account screen. Manage copies in iCloud or WebDAV through the service you selected.
 
-[Read the privacy policy](/four/privacy/#four-privacy-policy)
+[Terms of Use](/four/terms/#four-terms-of-use) · [Privacy Policy](/four/privacy/#four-privacy-policy)
